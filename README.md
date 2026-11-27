@@ -1,5 +1,7 @@
 # Octopost
 
+[![Octopost MCP connector](https://glama.ai/mcp/connectors/ink.octopost/octopost/badges/score.svg)](https://glama.ai/mcp/connectors/ink.octopost/octopost)
+
 Octopost is a remote MCP server and REST API that lets your AI agent post to X (Twitter), Bluesky, Mastodon and LinkedIn. Connect your accounts once; then Claude Code, Cursor, Codex or a script can post, schedule, queue and write threads in one call. Posts a person should check first wait in an approval queue. Plans from $29 a month.
 
 **Works with:** Claude Code, claude.ai, ChatGPT, Cursor, Codex, Gemini CLI, Windsurf, VS Code Copilot, OpenCode, any MCP client (sign in with OAuth, or send a Bearer API key), and plain HTTP from scripts and CI.
