@@ -1,5 +1,7 @@
 # Octopost
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-octopost-ink-octopost-plugin-3bc4dc5c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-octopost-ink-octopost-plugin-3bc4dc5c)
+
 [![Octopost MCP connector](https://glama.ai/mcp/connectors/ink.octopost/octopost/badges/score.svg)](https://glama.ai/mcp/connectors/ink.octopost/octopost)
 
 Octopost is a remote MCP server and REST API that lets your AI agent post to X (Twitter), Bluesky, Mastodon and LinkedIn. Connect your accounts once; then Claude Code, Cursor, Codex or a script can post, schedule, queue and write threads in one call. Posts a person should check first wait in an approval queue. Plans from $29 a month.
